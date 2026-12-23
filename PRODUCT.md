@@ -1,0 +1,2 @@
+# Fieldbook
+Mobile companion for a recurring four-player physical Catan group playing custom large rectangular boards with Seafarers and Cities & Knights. Primary task: quickly log real game events with explicit confirmation, then compare results across games. Board photography is mandatory, but photo pixels are not game state; user confirms tile labels and building adjacency. No scenario assumptions. Local-only storage and export. Never suggest tracked inventories are exact when hidden information is unavailable.
